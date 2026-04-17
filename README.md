@@ -1,5 +1,3 @@
-<img width="1248" height="704" alt="image" src="https://github.com/user-attachments/assets/311fb041-37f2-4212-9b8c-7062828cb761" />
-
 <h1 align="center"> 🏫 Sistema Escolar - POO </h1>
 
 <p align="center">
@@ -10,7 +8,8 @@
 ## 💻 Sobre o Projeto
 Este projeto é uma simulação de um sistema de cadastro escolar desenvolvido em **Java**. O objetivo principal foi aplicar na prática os quatro pilares fundamentais da **Programação Orientada a Objetos (POO)**, evoluindo de um cadastro simples até um modelo robusto, seguro e escalável.
 
-*(💡 Dica: Arraste a imagem ou GIF do seu terminal rodando o código aqui no GitHub para que ele gere o link e substitua este texto)*
+<img width="1248" height="704" alt="image" src="https://github.com/user-attachments/assets/311fb041-37f2-4212-9b8c-7062828cb761" />
+
 
 ---
 
@@ -23,7 +22,7 @@ O sistema foi estruturado para demonstrar a evolução do código, garantindo qu
 * **Polimorfismo:** Implementação do método `apresentar()` na classe base, que é sobrescrito (`@Override`) nas classes filhas. O sistema consegue iterar sobre uma lista genérica de pessoas e invocar a apresentação correta para cada tipo de usuário.
 * **Abstração:** A classe `Pessoa` foi definida como `abstract`, impedindo a instanciação de uma pessoa genérica no sistema (afinal, na regra de negócios da escola, ou se é aluno ou professor).
 
-*(💡 Dica: Se você fizer um Diagrama UML, adicione a imagem dele bem aqui!)*
+<img width="901" height="596" alt="image" src="https://github.com/user-attachments/assets/5e4cb9f6-a15f-415f-94ef-05d23436b19c" />
 
 ---
 
